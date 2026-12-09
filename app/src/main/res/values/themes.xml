@@ -1,0 +1,14 @@
+<resources>
+    <style name="Theme.SpatialOSVR" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#00E5FF</item>
+        <item name="colorPrimaryVariant">#00B8D4</item>
+        <item name="colorOnPrimary">#050814</item>
+        <item name="colorSecondary">#D500F9</item>
+        <item name="android:windowBackground">#050814</item>
+    </style>
+
+    <style name="Theme.SpatialOSVR.Fullscreen" parent="Theme.SpatialOSVR">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>
